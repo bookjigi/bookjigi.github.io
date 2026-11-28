@@ -1,13 +1,13 @@
 {
   "blog": "river1962",
-  "checkedDayKST": "2026-11-28",
-  "lastFullSuccessDayKST": "2026-11-28",
+  "checkedDayKST": "2026-11-29",
+  "lastFullSuccessDayKST": "2026-11-29",
   "sources": {
     "journal": "public-category",
     "intro": "public-category"
   },
   "counts": {
-    "journal": 114,
+    "journal": 115,
     "intro": 28
   }
 }

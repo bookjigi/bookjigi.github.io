@@ -4,6 +4,27 @@
   "autoSync": true,
   "records": [
     {
+      "id": 224495438801,
+      "category": "journal",
+      "title": "풍년인데도 감을 따지 못하는 농부들",
+      "date": "2026-11-28",
+      "type": "원문 연결",
+      "summary": "악양에서 맞는 가을 풍경은 참 아름답다.",
+      "source": "https://blog.naver.com/river1962/224495438801",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
       "id": 224489948403,
       "category": "journal",
       "title": "하동 악양 문학탐방 후기",
