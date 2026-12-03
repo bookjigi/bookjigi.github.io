@@ -71,6 +71,7 @@ Get-ChildItem (Join-Path $Src 'pages') -Filter *.html | ForEach-Object {
 
   $h = $head.Replace('{{LANG}}', $lang).Replace('{{EXTRA_HEAD}}', $extras[$lang]).Replace('{{TITLE}}', $meta['title']).Replace('{{DESCRIPTION}}', $meta['description']).Replace('{{URL}}', $url).Replace('{{SITE}}', $Site)
   if ($meta['ogimage']) { $h = $h.Replace("$Site/og-bookjigi-20261122.jpg", "$Site" + $meta['ogimage']) }
+  if ($meta['robots']) { $h = $h.Replace('</head>', "<meta name=""robots"" content=""" + $meta['robots'] + """>`n</head>") }
   $hd = $header.Replace("data-nav=""$nav""", "data-nav=""$nav"" aria-current=""page""")
 
   $sub = ''

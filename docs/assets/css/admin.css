@@ -1,0 +1,32 @@
+/* 하동책방 관리자 입구 페이지 (/admin/) */
+.ad-hero{padding:clamp(48px,8vw,104px) 0 clamp(64px,9vw,120px);background:radial-gradient(circle at 12% 8%,#fff 0,transparent 42%),linear-gradient(180deg,var(--paper),#F3ECE0)}
+.ad-grid{display:grid;grid-template-columns:minmax(0,.95fr) minmax(0,1.05fr);gap:clamp(28px,5vw,64px);align-items:center}
+.ad-crumb{font-size:.82rem;color:var(--ink-2);margin-bottom:18px}
+.ad-crumb a{color:var(--teal-d)}
+.ad-kicker{display:inline-flex;align-items:center;gap:8px;font-size:.78rem;font-weight:700;letter-spacing:.12em;color:var(--teal)}
+.ad-kicker::before{content:"";width:22px;height:2px;background:var(--ochre)}
+.ad-copy h1{margin:.5rem 0 1rem;font-size:clamp(2.2rem,5vw,3.4rem);line-height:1.22;letter-spacing:-.03em}
+.ad-copy h1 em{font-style:normal;color:var(--teal)}
+.ad-copy > p{margin:0 0 1.8rem;color:var(--ink-2);font-size:1.02rem}
+.ad-login{gap:.7em;min-height:58px;padding-inline:1.6em;font-size:1.02rem;box-shadow:0 14px 28px -14px rgba(33,81,77,.75)}
+.ad-login svg{width:24px;height:24px;flex:none;background:#fff;border-radius:50%;padding:3px}
+.ad-note{margin:1.1rem 0 0 !important;font-size:.84rem !important;color:var(--ink-2);max-width:30em}
+.ad-rooms{display:grid;gap:18px}
+.ad-room{position:relative;display:block;padding:28px 30px 26px 104px;border-radius:20px;background:#fff;border:1px solid var(--line);text-decoration:none;box-shadow:var(--shadow);transition:transform .2s ease,border-color .2s ease}
+.ad-room:hover{transform:translateY(-3px);border-color:#BFD8D3}
+.ad-room:focus-visible{outline:3px solid var(--teal);outline-offset:3px}
+.ad-ico{position:absolute;left:28px;top:28px;display:grid;place-items:center;width:54px;height:54px;border-radius:16px;background:var(--teal-l)}
+.ad-ico svg{width:26px;height:26px;fill:none;stroke:var(--teal-d);stroke-width:1.8;stroke-linejoin:round;stroke-linecap:round}
+.ad-room-ochre .ad-ico{background:var(--ochre-l)}
+.ad-room-ochre .ad-ico svg{stroke:#8A5A12}
+.ad-no{font-size:.74rem;font-weight:700;letter-spacing:.1em;color:var(--ochre)}
+.ad-room h2{margin:.1rem 0 .4rem;font-size:1.35rem}
+.ad-room p{margin:0 0 .9rem;color:var(--ink-2);font-size:.95rem;line-height:1.7}
+.ad-go{font-weight:700;color:var(--teal-d);font-size:.95rem}
+.ad-room-ochre .ad-go{color:#8A5A12}
+@media (max-width:900px){.ad-grid{grid-template-columns:1fr}}
+@media (max-width:560px){
+  .ad-room{padding:24px 22px 22px}
+  .ad-ico{position:static;margin-bottom:14px;width:48px;height:48px}
+  .ad-login{width:100%}
+}
