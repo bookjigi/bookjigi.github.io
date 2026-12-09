@@ -3,7 +3,7 @@
   "checkedDayKST": "2026-12-09",
   "lastFullSuccessDayKST": "2026-12-09",
   "sources": {
-    "journal": "public-category",
+    "journal": "rss-public-detail-fallback",
     "intro": "public-category"
   },
   "counts": {
