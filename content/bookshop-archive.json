@@ -4,6 +4,48 @@
   "autoSync": true,
   "records": [
     {
+      "id": 224528487812,
+      "category": "journal",
+      "title": "KBS 클래식FM 〈신윤주의 가정음악〉에 이틀 연속 소개된 하동책방 이야기 (12월 22일·23일)",
+      "date": "2026-12-23",
+      "type": "원문 연결",
+      "summary": "KBS 클래식FM(1FM) 〈신윤주의 가정음악〉(매일 오전 9시~11시, 진행 신윤주 아나운서)에 이틀 연속 하동책방 이야기가 소개되었습니다. 12월 22일에는 아내가 보낸 사연이, 12월 23일…",
+      "source": "https://blog.naver.com/river1962/224528487812",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
+      "id": 224528207445,
+      "category": "journal",
+      "title": "12월 23일 솔향 아우님과...",
+      "date": "2026-12-23",
+      "type": "원문 연결",
+      "summary": "오전에 솔향 박봉환 아우님이 책방에 들렀다.",
+      "source": "https://blog.naver.com/river1962/224528207445",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
       "id": 224509687526,
       "category": "journal",
       "title": "10월3일 책방이야기",
