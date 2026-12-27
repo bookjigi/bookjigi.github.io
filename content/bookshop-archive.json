@@ -4,6 +4,27 @@
   "autoSync": true,
   "records": [
     {
+      "id": 224531751761,
+      "category": "journal",
+      "title": "성탄 연휴 이틀째, 꽁꽁 언 아침을 지나",
+      "date": "2026-12-26",
+      "type": "원문 연결",
+      "summary": "2026년 12월 26일, 토요일.",
+      "source": "https://blog.naver.com/river1962/224531751761",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
       "id": 224530576174,
       "category": "journal",
       "title": "성탄절, 바람이 세차게 불던 날",
