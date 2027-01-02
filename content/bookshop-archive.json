@@ -4,6 +4,90 @@
   "autoSync": true,
   "records": [
     {
+      "id": 224538976584,
+      "category": "journal",
+      "title": "2027년 새해 인사를 전합니다",
+      "date": "2027-01-01",
+      "type": "원문 연결",
+      "summary": "피천득 「인연」을 다시 읽으며 새해카드를 준비하고 따뜻한 인사를 나누며 한 해를 시작할 수 있어 감사합니다.",
+      "source": "https://blog.naver.com/river1962/224538976584",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
+      "id": 224538533295,
+      "category": "journal",
+      "title": "한 사람은 그림을 그리고, 한 사람은 책방을 열었다",
+      "date": "2026-12-31",
+      "type": "원문 연결",
+      "summary": "요즘 저녁마다 김형국 서울대 명예교수가 쓴 『박경리 이야기』(나남출판, 2022)를 조금씩 읽고 있습니다.",
+      "source": "https://blog.naver.com/river1962/224538533295",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
+      "id": 224538099997,
+      "category": "journal",
+      "title": "2026년의 마지막 날, 악양생활문화센터 정기철 선생님께 감사를 전합니다",
+      "date": "2026-12-31",
+      "type": "원문 연결",
+      "summary": "2026년 12월 31일, 올 한 해를 마무리하는 날입니다.",
+      "source": "https://blog.naver.com/river1962/224538099997",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
+      "id": 224537802389,
+      "category": "journal",
+      "title": "2026년의 마지막 아침, 사랑과 평화를 전합니다",
+      "date": "2026-12-31",
+      "type": "원문 연결",
+      "summary": "2026년 12월 31일, 올해 마지막 날 아침입니다.",
+      "source": "https://blog.naver.com/river1962/224537802389",
+      "parts": [],
+      "links": [],
+      "hiddenImages": 0,
+      "hasMedia": false,
+      "image": null,
+      "isExternal": true,
+      "isSensitive": false,
+      "sync": {
+        "origin": "naver-public",
+        "categoryNo": 92,
+        "mode": "excerpt-link-only"
+      }
+    },
+    {
       "id": 224531751761,
       "category": "journal",
       "title": "성탄 연휴 이틀째, 꽁꽁 언 아침을 지나",
